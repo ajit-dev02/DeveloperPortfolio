@@ -1,0 +1,6 @@
+cls@LAPTOP-32A4VO1:~$ ls -la ~ >> Linux/commands_output.txt
+cls@LAPTOP-32A4VO1:~$ ps aux | head -10 >> Linux/commands_output.txt
+cls@LAPTOP-32A4VO1:~$ df -h >> Linux/commands_output.txt
+cls@LAPTOP-32A4VO1:~$ git add Linux/ && git commit -m
+fatal: not a git repository (or any of the parent directories): .git
+cls@LAPTOP-32A4VO1:~$
